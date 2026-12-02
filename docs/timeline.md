@@ -5,8 +5,9 @@ Simulator/PDK: SKY130 (xschem, ngspice, Magic/KLayout)
 
 ## Pace and Rules
 
-- Realistic pace: about 8 to 12 hours per week (reading + end-of-chapter problems + SKY130 sims).
-- Core spine target: ~21 weeks (~5 months). If a week slips, shift the schedule instead of skipping problems or sims.
+- Realistic pace: 6 to 8 hours per week (reading + end-of-chapter problems + SKY130 sims).
+- Core spine target: 31 weeks (~7 months, including built-in buffer/review weeks).
+- Buffer / review week every 6 weeks (Wk 7, 13, 19, 25, 31, 37): use it to catch up on any delayed sims/problems, or review weak spots if you are on track. If you still slip past a buffer week, shift the schedule instead of skipping problems or sims.
 - Don't move past Ch 2 until the small-signal model (2.4.3) is crystal clear. Like as clear as ohms law.
 - Don't get stuck in Ch 8's advanced sections (8.6 to 8.9) on the first pass.
 - Start layout (Ch 19) early in parallel instead of saving it for the end.
@@ -22,19 +23,26 @@ Simulator/PDK: SKY130 (xschem, ngspice, Magic/KLayout)
 | Section | Planned | Target Finish | Actual Finish | Delay | Status | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | Setup + Ch 1 (skim) + Ch 18 | Wk 1 | 2026-12-06 | | | On Track | |
-| Ch 2: Basic MOS Physics | Wk 2 to 3 | 2026-12-20 | | | Not Started | |
-| Ch 3: Single-Stage Amps | Wk 4 to 6 | 2027-01-10 | | | Not Started | |
-| Ch 4: Diff Amps | Wk 7 to 8 | 2027-01-24 | | | Not Started | |
-| Ch 5: Current Mirrors + Biasing | Wk 9 to 10 | 2027-02-07 | | | Not Started | |
-| Ch 19: First Layout (Mirror/Diff Pair) | Wk 9 to 10 | 2027-02-07 | | | Not Started | Parallel |
-| Ch 6: Frequency Response | Wk 11 to 12 | 2027-02-21 | | | Not Started | |
-| Ch 8: Feedback (8.1 to 8.5) | Wk 13 to 14 | 2027-03-07 | | | Not Started | |
-| Ch 9: Op Amps | Wk 15 to 17 | 2027-03-28 | | | Not Started | |
-| Ch 10: Stability + Compensation | Wk 18 to 19 | 2027-04-11 | | | Not Started | |
-| Ch 11: Design Studies + Op-Amp Layout | Wk 20 to 21 | 2027-04-25 | | | Not Started | |
-| Ch 7: Noise | Wk 22 to 23 | 2027-05-09 | | | Not Started | Second tier |
-| Ch 12: Bandgap + Layout | Wk 24 to 26 | 2027-05-30 | | | Not Started | Second tier |
-| Situational (Ch 13/14/15/16/17) | Wk 27+ | 2027-05-31+ | | | Not Started | Pick by interest |
+| Ch 2: Basic MOS Physics | Wk 2 to 4 | 2026-12-27 | | | Not Started | |
+| Ch 3 (Part 1): CS + Source Follower | Wk 5 to 6 | 2027-01-10 | | | Not Started | |
+| **Buffer / Review 1** | Wk 7 | 2027-01-17 | | | Not Started | Catch up + small-signal drill |
+| Ch 3 (Part 2): CG + Cascode | Wk 8 to 9 | 2027-01-31 | | | Not Started | |
+| Ch 4: Diff Amps | Wk 10 to 12 | 2027-02-21 | | | Not Started | |
+| **Buffer / Review 2** | Wk 13 | 2027-02-28 | | | Not Started | Catch up + Ch 3/4 review |
+| Ch 5: Current Mirrors + Biasing | Wk 14 to 16 | 2027-03-21 | | | Not Started | |
+| Ch 19: First Layout (Mirror/Diff Pair) | Wk 14 to 16 | 2027-03-21 | | | Not Started | Parallel |
+| Ch 6: Frequency Response | Wk 17 to 18 | 2027-04-04 | | | Not Started | |
+| **Buffer / Review 3** | Wk 19 | 2027-04-11 | | | Not Started | Catch up + finish first layout |
+| Ch 8: Feedback (8.1 to 8.5) | Wk 20 to 21 | 2027-04-25 | | | Not Started | |
+| Ch 9: Op Amps | Wk 22 to 24 | 2027-05-16 | | | Not Started | |
+| **Buffer / Review 4** | Wk 25 | 2027-05-23 | | | Not Started | Catch up + op-amp sim review |
+| Ch 10: Stability + Compensation | Wk 26 to 27 | 2027-06-06 | | | Not Started | |
+| Ch 11: Design Studies + Op-Amp Layout | Wk 28 to 30 | 2027-06-27 | | | Not Started | |
+| **Buffer / Review 5 (Spine Wrap-Up)** | Wk 31 | 2027-07-04 | | | Not Started | PEX/corners polish + review |
+| Ch 7: Noise | Wk 32 to 33 | 2027-07-18 | | | Not Started | Second tier |
+| Ch 12: Bandgap + Layout | Wk 34 to 36 | 2027-08-08 | | | Not Started | Second tier |
+| **Buffer / Review 6 (Tier 2 Wrap-Up)** | Wk 37 | 2027-08-15 | | | Not Started | Review + pick next track |
+| Situational (Ch 13/14/15/16/17) | Wk 38+ | 2027-08-16+ | | | Not Started | Pick by interest |
 
 ---
 The core spine (do these in order, these are non-negotiable)
@@ -82,47 +90,66 @@ Then, by priority/interest: 7 (noise), 12 (bandgap), then 13/14/15/16/17 selecti
 
 ---
 
-## Phase 1: The Core Spine (Weeks 2 to 21)
+## Phase 1: The Core Spine (Weeks 2 to 31)
 
-Do these in order. Thorough reading, problems, and SKY130 simulations for every chapter.
+Do these in order. Thorough reading, problems, and SKY130 simulations for every chapter (6 to 8 hrs/week, with a buffer/review week every 6 weeks).
 
-- [ ] **Weeks 2 to 3: Ch 2, Basic MOS Device Physics**
+- [ ] **Weeks 2 to 4: Ch 2, Basic MOS Device Physics**
   - Focus: I/V characteristics, transconductance (gm), output resistance (ro), body effect, and especially the small-signal model (2.4.3). This is your new "Ohm's law."
   - SKY130 sim: NMOS and PMOS Id-Vds and Id-Vgs sweeps, extract Vth, gm, ro, and plot gm/Id.
 
-- [ ] **Weeks 4 to 6: Ch 3, Single-Stage Amplifiers**
-  - Focus: Common-source, source follower, common-gate, cascode. The heart of analog; every bigger circuit is built from these.
-  - SKY130 sim: Build and simulate each topology (DC bias point, gain, output swing, Rout).
+- [ ] **Weeks 5 to 6: Ch 3 (Part 1), Common-Source and Source Follower**
+  - Focus: Common-source stages (resistive, diode-connected, current-source loads, source degeneration) and source follower.
+  - SKY130 sim: DC bias point, small-signal gain, output swing, and Rout for CS and SF topologies.
 
-- [ ] **Weeks 7 to 8: Ch 4, Differential Amplifiers**
+- [ ] **Week 7: Buffer / Review 1**
+  - Catch up on any leftover Ch 2 or Ch 3 (Part 1) problems/sims. If on track, re-drill small-signal analysis until it is automatic.
+
+- [ ] **Weeks 8 to 9: Ch 3 (Part 2), Common-Gate and Cascode**
+  - Focus: Common-gate, telescopic/folded cascode basics, active loads. Every bigger analog block builds on Ch 3.
+  - SKY130 sim: CG and cascode gain, Rout boost, and headroom/swing tradeoffs.
+
+- [ ] **Weeks 10 to 12: Ch 4, Differential Amplifiers**
   - Focus: Diff pair, small-signal differential/common-mode response, active-load diff pair.
   - SKY130 sim: Diff pair DC transfer curve, differential gain, and CMRR.
 
-- [ ] **Weeks 9 to 10: Ch 5, Current Mirrors and Biasing**
+- [ ] **Week 13: Buffer / Review 2**
+  - Catch up on Ch 3/4 problems or sims. If on track, review single-stage + diff pair hand calculations vs SKY130 results.
+
+- [ ] **Weeks 14 to 16: Ch 5, Current Mirrors and Biasing**
   - Focus: Basic, cascode, and active current mirrors.
   - SKY130 sim: Mirror matching, minimum headroom/compliance voltage, and output resistance.
   - *Parallel layout start:* Read **Ch 19 (Layout and Packaging)** sections on matching, multifinger devices, and symmetry, and do your first SKY130 layout (current mirror or diff pair) with DRC/LVS.
 
-- [ ] **Weeks 11 to 12: Ch 6, Frequency Response**
+- [ ] **Weeks 17 to 18: Ch 6, Frequency Response**
   - Focus: Poles, zeros, Miller effect, and high-frequency behavior of single-stage and diff amps.
   - SKY130 sim: AC sweeps (Bode plots), -3 dB bandwidth, and verify Miller capacitance scaling.
 
-- [ ] **Weeks 13 to 14: Ch 8, Feedback (8.1 to 8.5 only)**
+- [ ] **Week 19: Buffer / Review 3**
+  - Catch up on Ch 6 or finish DRC/LVS on your first mirror/diff pair layout.
+
+- [ ] **Weeks 20 to 21: Ch 8, Feedback (8.1 to 8.5 only)**
   - Focus: Do **8.1 to 8.5** thoroughly (concepts, topologies, loading, two-port models).
   - Skip for now: Treat **8.6 to 8.9** (Bode, Middlebrook, Blackman, return-ratio subtleties) as reference/skim on the first pass so you keep momentum. Come back later.
   - SKY130 sim: Simple closed-loop amp checking closed-loop gain, loading, and input/output impedance.
 
-- [ ] **Weeks 15 to 17: Ch 9, Op Amps**
+- [ ] **Weeks 22 to 24: Ch 9, Op Amps**
   - Focus: Telescopic, folded cascode, and two-stage op-amps, slew rate, CMRR, PSRR. Where everything comes together.
   - SKY130 sim: Open-loop DC, AC, and transient characterization of a two-stage or telescopic op-amp.
 
-- [ ] **Weeks 18 to 19: Ch 10, Stability and Frequency Compensation**
+- [ ] **Week 25: Buffer / Review 4**
+  - Catch up on Ch 8/9 and make sure your open-loop op-amp testbench is clean before compensation.
+
+- [ ] **Weeks 26 to 27: Ch 10, Stability and Frequency Compensation**
   - Focus: Phase margin, Miller compensation, nulling resistor, multipole stability. Inseparable from Ch 9.
   - SKY130 sim: Loop-gain AC stability sim, tune phase margin (>= 60 deg), verify unity-gain step response.
 
-- [ ] **Weeks 20 to 21: Ch 11, Nanometer Design Studies (inserted early)**
+- [ ] **Weeks 28 to 30: Ch 11, Nanometer Design Studies (inserted early)**
   - Focus: Relevant parts of Ch 11 right after Ch 9 and 10: gm/Id sizing procedures and worked telescopic / two-stage op-amp examples. Connect theory to real design.
   - SKY130 project: Size a real two-stage or telescopic op-amp to spec using gm/Id, verify across corners, and lay it out using **Ch 19** principles (DRC, LVS, post-layout sim).
+
+- [ ] **Week 31: Buffer / Review 5 (Core Spine Wrap-Up)**
+  - Finish op-amp PEX/corner checks, clean up notes/repo, and review any shaky spine topics before moving to Second Tier.
 
 ---
 
@@ -130,29 +157,32 @@ Do these in order. Thorough reading, problems, and SKY130 simulations for every 
 
 Don't leave layout for the end. Pair **Ch 19 (Layout and Packaging)** with real SKY130 builds:
 
-- **Weeks 9 to 10:** First layout (current mirror + diff pair) focusing on multifinger transistors, symmetry, and matching.
-- **Weeks 20 to 21:** Full op-amp layout + parasitic extraction (PEX) to see how layout affects gain and phase margin.
-- **Weeks 24 to 26:** Bandgap layout focused on ratio matching.
+- **Weeks 14 to 16:** First layout (current mirror + diff pair) focusing on multifinger transistors, symmetry, and matching.
+- **Weeks 28 to 30:** Full op-amp layout + parasitic extraction (PEX) to see how layout affects gain and phase margin.
+- **Weeks 34 to 36:** Bandgap layout focused on ratio matching.
 
 ---
 
-## Phase 2: Second Tier (Weeks 22 to 26)
+## Phase 2: Second Tier (Weeks 32 to 37)
 
 Important topics to hit right after the core spine.
 
-- [ ] **Weeks 22 to 23: Ch 7, Noise**
+- [ ] **Weeks 32 to 33: Ch 7, Noise**
   - Focus: Thermal and flicker noise, input-referred noise in single-stage amps and diff pairs. Directly relevant for BioNode-style low-signal work.
   - SKY130 sim: `.noise` analysis on a low-noise front-end stage, compare hand calc vs sim.
 
-- [ ] **Weeks 24 to 26: Ch 12, Bandgap References**
+- [ ] **Weeks 34 to 36: Ch 12, Bandgap References**
   - Focus: The classic matching-and-ratios circuit (PTAT/CTAT, startup, curvature). Great design exercise after op-amps.
-  - SKY130 sim: Temperature sweep (-40 C to 125 C), supply sensitivity, and startup transient.
+  - SKY130 sim: Temperature sweep (-40 C to 125 C), supply sensitivity, startup transient, and matching layout.
+
+- [ ] **Week 37: Buffer / Review 6 (Second Tier Wrap-Up)**
+  - Catch up on Ch 7/12 sims/layout and decide which situational track to take next.
 
 ---
 
-## Phase 3: Situational / Pick by Interest (Week 27+)
+## Phase 3: Situational / Pick by Interest (Week 38+)
 
-Don't grind these linearly. Pick what matches what you want to build next (plan 2 to 3 weeks per chapter you choose):
+Don't grind these linearly. Pick what matches what you want to build next (plan 3 to 4 weeks per chapter at 6 to 8 hrs/week, keeping a buffer/review week every 6 weeks):
 
 - **RF lean:**
   - [ ] **Ch 15: Oscillators** (ring, LC/VCO)
@@ -169,7 +199,7 @@ Don't grind these linearly. Pick what matches what you want to build next (plan 
 ## Quick Path Summary
 
 1. **Setup:** Ch 1 (skim) + Ch 18 (light read) + SKY130 tools (Week 1)
-2. **Core spine:** 2 -> 3 -> 4 -> 5 -> 6 -> 8 (8.1 to 8.5) -> 9 -> 10 -> Ch 11 design studies (Weeks 2 to 21)
-3. **Parallel:** Ch 19 paired with SKY130 layout starting around Week 9
-4. **Second tier:** Ch 7 (noise) -> Ch 12 (bandgap) (Weeks 22 to 26)
-5. **Situational:** Ch 15, 16 (RF) or Ch 13, 14, 17 as needed (Week 27+)
+2. **Core spine:** 2 -> 3 -> 4 -> 5 -> 6 -> 8 (8.1 to 8.5) -> 9 -> 10 -> Ch 11 design studies, with buffer/review weeks on Wk 7, 13, 19, 25, 31 (Weeks 2 to 31)
+3. **Parallel:** Ch 19 paired with SKY130 layout starting in Weeks 14 to 16
+4. **Second tier:** Ch 7 (noise) -> Ch 12 (bandgap) + Buffer 6 (Weeks 32 to 37)
+5. **Situational:** Ch 15, 16 (RF) or Ch 13, 14, 17 as needed (Week 38+)
